@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elbek Chorshanbiyev - Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Elbek Chorshanbiyev, Frontend Developer & Cybersecurity Engineer.">
+  <meta name="keywords" content="Elbek Chorshanbiyev, Cybersecurity, AI Engineer, Frontend Developer, Portfolio">
+
+  <!-- Open Graph tags for Link Previews -->
+  <meta property="og:title" content="Elbek Chorshanbiyev - Portfolio">
+  <meta property="og:description" content="Frontend Developer & Cybersecurity Engineer Portfolio">
+  <meta property="og:type" content="website">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Core V2 CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="locked">
+
+  <!-- Lock Unlocking Intro Sequence -->
+  <div id="intro-terminal">
+    <div class="lock-container">
+      <i class="fas fa-lock" id="intro-lock"></i>
+      <div class="lock-text" id="intro-lock-text">ACCESSING...</div>
+    </div>
+  </div>
+
+  <!-- Main Application Wrapper -->
+  <div id="app-wrapper" style="opacity: 0; pointer-events: none; transition: opacity 0.8s ease-in-out;">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo"><span class="neon-text">~/</span>Pentester & Developer</a>
+        <ul class="nav-links">
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+          <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+          <li><a href="#certificates" data-i18n="nav_certificates">Certificates</a></li>
+          <li><a href="#resume" data-i18n="nav_resume">Resume</a></li>
+        </ul>
+        <div class="nav-controls">
+          <div class="lang-switcher">
+            <i class="fas fa-globe"></i>
+            <select id="lang-select">
+              <option value="en">EN</option>
+              <option value="uz">UZ</option>
+              <option value="ru">RU</option>
+            </select>
+          </div>
+          <div class="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-padding">
+      <div class="container hero-container">
+        <div class="hero-content ">
+          <p class="greeting" data-i18n="hero_greeting">Hello, I am</p>
+          <h1 class="name" data-i18n="hero_name">Elbek Chorshanbiyev</h1>
+          <h2 class="title">I'm a <span class="typewriter-hero neon-text"></span><span class="cursor">_</span></h2>
+          <p class="tagline" data-i18n="hero_desc">"Building Secure Systems, Intelligent Solutions, and Scalable
+            Software."</p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary premium-btn" data-i18n="hero_btn_work">View Work</a>
+            <a href="#contact" class="btn btn-secondary premium-btn" data-i18n="hero_btn_contact">Contact Me</a>
+          </div>
+
+          <div class="social-links-hero">
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/elbek-chorshanbiyev-6ab09a369/" target="_blank"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://t.me/kaylenak" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            <a href="mailto:elbekchorshanbiyev12@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image ">
+          <div class="image-wrapper">
+            <div class="glow-ring"></div>
+            <!-- Hero Image properly inserted as requested -->
+            <img src="./assets/images/home.png" alt="Elbek Chorshanbiyev"
+              onerror="this.src='./assets/images/profile.png'">
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <a href="#about"><i class="fas fa-chevron-down"></i></a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-alt section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="about_title">01. About Me</span>
+          </h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="about-content ">
+          <div class="about-text glass-card">
+            <p data-i18n="about_p1">I am an experienced engineer with a deep passion for technology, specializing in the
+              intersection of security, artificial intelligence, and software development.</p>
+            <p data-i18n="about_p2">My holistic approach to technology allows me to view systems from an attacker's
+              perspective while possessing the necessary engineering skills to build robust, scalable, and intelligent
+              solutions from the ground up.</p>
+
+            <ul class="role-list">
+              <li><i class="fas fa-shield-alt icon-neon"></i> <span data-i18n="role_cyber">Cybersecurity
+                  Specialist</span></li>
+              <li><i class="fas fa-server icon-neon"></i> <span data-i18n="role_os">Windows & Linux Engineer</span></li>
+              <!-- Replaced Full Stack with Frontend Developer per request -->
+              <li><i class="fas fa-code icon-neon"></i> <span data-i18n="role_fs">Frontend Developer</span></li>
+              <li><i class="fas fa-brain icon-neon"></i> <span data-i18n="role_ai">AI Engineer</span></li>
+              <li><i class="fas fa-laptop-code icon-neon"></i> <span data-i18n="role_web">Web & Software Creator</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="skills_title">02. Technical
+              Skills</span></h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category glass-card ">
+            <h3 class="category-title"><i class="fas fa-shield-virus"></i> <span
+                data-i18n="skills_cat_cyber">Cybersecurity</span></h3>
+            <div class="skill-items">
+              <div class="skill-item premium-hover"><i class="fas fa-network-wired"></i> <span>Network Sec</span></div>
+              <div class="skill-item premium-hover"><i class="fas fa-user-secret"></i> <span>Pen Testing</span></div>
+              <div class="skill-item premium-hover"><i class="fas fa-bug"></i> <span>Vuln Analysis</span></div>
+              <div class="skill-item premium-hover"><i class="fas fa-lock"></i> <span>Cryptography</span></div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card ">
+            <h3 class="category-title"><i class="fas fa-code"></i> <span data-i18n="skills_cat_prog">Programming</span>
+            </h3>
+            <div class="skill-items">
+              <div class="skill-item premium-hover"><i class="fab fa-python"></i> <span>Python</span></div>
+              <div class="skill-item premium-hover"><i class="fab fa-js"></i> <span>JavaScript</span></div>
+              <div class="skill-item premium-hover"><i class="fab fa-react"></i> <span>Frontend/React</span></div>
+              <div class="skill-item premium-hover"><i class="fas fa-database"></i> <span>SQL/NoSQL</span></div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card ">
+            <h3 class="category-title"><i class="fas fa-server"></i> <span data-i18n="skills_cat_devops">DevOps</span>
+            </h3>
+            <div class="skill-items">
+              <div class="skill-item premium-hover"><i class="fab fa-linux"></i> <span>Linux</span></div>
+              <div class="skill-item premium-hover"><i class="fab fa-docker"></i> <span>Docker</span></div>
+              <div class="skill-item premium-hover"><i class="fab fa-git-alt"></i> <span>Git</span></div>
+              <div class="skill-item premium-hover"><i class="fas fa-terminal"></i> <span>Bash</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="bg-alt section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="exp_title">03. Experience &
+              Platforms</span></h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="flex-layout">
+          <div class="platform-list expand-flex glass-card ">
+            <h3 data-i18n="exp_platforms">Learning & Training Platforms</h3>
+            <ul class="styled-list">
+              <li><i class="fas fa-check-circle icon-neon"></i> TryHackMe</li>
+              <li><i class="fas fa-check-circle icon-neon"></i> Hack The Box</li>
+              <li><i class="fas fa-check-circle icon-neon"></i> RangeForce</li>
+              <li><i class="fas fa-check-circle icon-neon"></i> PortSwigger Web Security Academy</li>
+            </ul>
+          </div>
+
+          <div class="ctf-highlight expand-flex glass-card alert-box ">
+            <i class="fas fa-flag ctf-icon"></i>
+            <h3 data-i18n="exp_ctf_title">CTF Experience</h3>
+            <p data-i18n="exp_ctf_desc">Actively participating in Capture The Flag competitions to hone offensive
+              security skills, cryptography, reverse engineering, and web exploitation techniques in real-world
+              simulated environments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="projects_title">04. Projects</span>
+          </h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-card premium-hover ">
+            <div class="project-top">
+              <i class="far fa-folder folder-icon"></i>
+              <div class="project-links">
+                <a href="#"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title" data-i18n="projects_p1_title">Flask JWT Auth System</h3>
+            <p class="project-desc" data-i18n="projects_p1_desc">A secure backend authentication system implementing
+              JSON Web Tokens, password hashing, and role-based access control.</p>
+            <ul class="tech-stack">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>JWT</li>
+              <li>SQLite</li>
+            </ul>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card glass-card premium-hover ">
+            <div class="project-top">
+              <i class="far fa-folder folder-icon"></i>
+              <div class="project-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title" data-i18n="projects_p2_title">User Management Tool</h3>
+            <p class="project-desc" data-i18n="projects_p2_desc">A Bash-based command-line interface tool for managing
+              Linux users, groups, and permissions securely and efficiently.</p>
+            <ul class="tech-stack">
+              <li>Bash</li>
+              <li>Linux</li>
+              <li>Shell Scripting</li>
+            </ul>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card glass-card premium-hover ">
+            <div class="project-top">
+              <i class="far fa-folder folder-icon"></i>
+              <div class="project-links">
+                <a href="#"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title" data-i18n="projects_p3_title">CTF Challenge Dev</h3>
+            <p class="project-desc" data-i18n="projects_p3_desc">Custom Capture The Flag challenges developed to test
+              vulnerabilities in web applications and network configurations.</p>
+            <ul class="tech-stack">
+              <li>Web Sec</li>
+              <li>Docker</li>
+              <li>Python</li>
+            </ul>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card glass-card premium-hover ">
+            <div class="project-top">
+              <i class="far fa-folder folder-icon"></i>
+              <div class="project-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title" data-i18n="projects_p4_title">Backend API Projects</h3>
+            <p class="project-desc" data-i18n="projects_p4_desc">Various robust and scalable RESTful API services built
+              with performance and security integration in mind.</p>
+            <ul class="tech-stack">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card glass-card premium-hover ">
+            <div class="project-top">
+              <i class="far fa-folder folder-icon"></i>
+              <div class="project-links">
+                <a href="#"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title" data-i18n="projects_p5_title">AI Experimental Projects</h3>
+            <p class="project-desc" data-i18n="projects_p5_desc">Exploratory projects integrating machine learning
+              models with practical applications and data analysis scripts.</p>
+            <ul class="tech-stack">
+              <li>Python</li>
+              <li>TensorFlow</li>
+              <li>Pandas</li>
+              <li>Scikit-Learn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="bg-alt section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="cert_title">05. Certificates</span>
+          </h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/sertificat1.png" alt="Cisco Inroduction to CyberSecurity"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>Cisco Inroduction to CyberSecurity</h4>
+            </div>
+          </div>
+
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/sertificat2.png" alt="Cisco Ethical Hacker"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>Cisco Ethical Hacker</h4>
+            </div>
+          </div>
+
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/sertificat3.png" alt="Haad TC completed Red 0"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>Haad TC completed Red 0</h4>
+            </div>
+          </div>
+
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/sertificat4.png" alt="Haad TC completed Red 1"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>Haad TC completed Red 1</h4>
+            </div>
+          </div>
+
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/hackthebox.png" alt="HacktheBox Meow Lab"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>HacktheBox Meow Lab</h4>
+            </div>
+          </div>
+
+          <div class="cert-card " onclick="openCertModal(this)">
+            <div class="cert-img">
+              <img src="./assets/certificates/hackthebox1.png" alt="HacktheBox Redeemer Lab"
+                onerror="this.src='./assets/images/placeholder.png'">
+              <div class="cert-overlay"><span class="btn btn-primary" data-i18n="cert_view">View Full</span></div>
+            </div>
+            <div class="cert-info">
+              <h4>HacktheBox Redeemer Lab</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section (Online View + PDF) -->
+    <section id="resume" class="section-padding">
+      <div class="container">
+        <div class="section-header ">
+          <h2 class="section-title"><span class="neon-text"></span> <span data-i18n="resume_title">06. Online
+              Resume</span></h2>
+          <div class="line"></div>
+        </div>
+
+        <!-- Added the requested resume.png image inline within the resume grid container -->
+        <div style="text-align: center; margin-bottom: 40px;" class="">
+          <img src="./assets/images/resume.png" alt="Resume Graphic"
+            style="max-width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,255,204,0.1); border: 1px solid rgba(0,255,204,0.2); display: inline-block;">
+        </div>
+
+        <div class="resume-grid">
+          <div class="resume-col ">
+            <h3 class="resume-heading mb-4"><i class="fas fa-graduation-cap"></i> <span
+                data-i18n="resume_edu">Education</span></h3>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_edu_1">School 21, Programming School (2024 – Present)</h4>
+              <p data-i18n="resume_edu_1_desc">One of the first students. Intensive training in algorithms, networks,
+                and system programming.</p>
+            </div>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_edu_2">Haad TC, Cybersecurity School (2025 – Present)</h4>
+              <p data-i18n="resume_edu_2_desc">Practical cybersecurity, CTF competitions, and penetration testing.</p>
+            </div>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_edu_3">Nizami Tashkent State Pedagogical University</h4>
+              <p data-i18n="resume_edu_3_desc">Bachelor’s Degree. Major: Management.</p>
+            </div>
+          </div>
+
+          <div class="resume-col ">
+            <h3 class="resume-heading mb-4"><i class="fas fa-briefcase"></i> <span
+                data-i18n="resume_exp">Experience</span></h3>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_exp_1">Volunteer, School 21 (Present)</h4>
+              <p data-i18n="resume_exp_1_desc">Provided practical assistance and mentorship.</p>
+            </div>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_exp_2">CTF Participant</h4>
+              <p data-i18n="resume_exp_2_desc">Performed practical penetration testing and analysis on TryHackMe and
+                Hack The Box platforms.</p>
+            </div>
+            <div class="resume-item glass-card mb-4">
+              <h4 data-i18n="resume_exp_3">Intern, Department of Preschool and School Education (2023–2024)</h4>
+              <p></p>
+            </div>
+
+            <h3 class="resume-heading mb-4 mt-5"><i class="fas fa-info-circle"></i> <span
+                data-i18n="resume_skills">Additional Details</span></h3>
+            <div class="resume-item glass-card mb-4">
+              <p data-i18n="resume_lang">Languages: Uzbek (Advanced), English (Intermediate), Russian (Beginner)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5" style="opacity: 1; visibility: visible;">
+          <a href="./assets/resume/CHORSHANBIYEV ELBEK rezumeEng.pdf" target="_blank"
+            class="btn btn-primary btn-lg premium-btn">
+            <i class="fas fa-file-download" style="margin-right: 10px;"></i>
+            <span data-i18n="resume_download">Download Resume PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-alt section-padding text-center">
+      <div class="container max-w-lg">
+        <p class="greeting neon-text mb-3" data-i18n="contact_title">07. What's Next?</p>
+        <h2 class="contact-heading" data-i18n="contact_heading">Get In Touch</h2>
+        <div class="contact-content">
+          <p data-i18n="contact_desc">I am currently open for new opportunities. Whether you have a question, a project
+            proposal, or just want to say hi, I'll try my best to get back to you!</p>
+
+          <div class="contact-links-grid mb-5">
+            <a href="mailto:elbekchorshanbiyev12@gmail.com" class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span data-i18n="contact_email">Email Me</span>
+              <small class="mt-2 text-muted">elbekchorshanbiyev12@gmail.com</small>
+            </a>
+            <a href="tel:+998770747047" class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>Phone</span>
+              <small class="mt-2 text-muted">+998 77 074 70 47</small>
+            </a>
+            <a href="https://t.me/kaylenak" target="_blank" class="contact-item">
+              <i class="fab fa-telegram-plane"></i>
+              <span data-i18n="contact_telegram">Telegram</span>
+              <small class="mt-2 text-muted">@kaylenak</small>
+            </a>
+            <div class="contact-item" style="cursor: default;">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Location</span>
+              <small class="mt-2 text-muted">Toshkent, O'zbekiston</small>
+            </div>
+          </div>
+
+          <a href="mailto:elbekchorshanbiyev12@gmail.com" class="btn btn-secondary btn-lg premium-btn"
+            data-i18n="hero_btn_contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-content fade-in">
+        <div class="footer-logo neon-text">~/Pentester & Developer</div>
+        <p>
+          <a href="https://github.com" target="_blank"><i class="fab fa-github" style="margin-right: 15px;"></i></a>
+          <a href="https://www.linkedin.com/in/elbek-chorshanbiyev-6ab09a369/" target="_blank"><i
+              class="fab fa-linkedin-in" style="margin-right: 15px;"></i></a>
+          <a href="mailto:elbekchorshanbiyev12@gmail.com"><i class="fas fa-envelope"
+              style="margin-right: 15px;"></i></a>
+        </p>
+        <p class="footer-small" data-i18n="footer_text">Designed & Built by Elbek Chorshanbiyev</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Certificate Modal -->
+  <div id="cert-modal-overlay" class="modal-overlay">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modal-img">
+    <div id="modal-caption" class="neon-text"></div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
