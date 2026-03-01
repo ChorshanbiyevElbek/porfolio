@@ -1029,17 +1029,30 @@ footer {
 /* --- Responsive Design --- */
 @media screen and (max-width: 900px) {
     .hero-container {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+        justify-content: center;
         text-align: center;
     }
 
     .hero-content {
         order: 2;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
     .hero-image {
         order: 1;
+        justify-content: center;
         margin-bottom: 30px;
+        width: 100%;
+    }
+
+    .image-wrapper {
+        width: 300px;
+        height: 300px;
+        margin-right: 0;
     }
 
     .tagline {
